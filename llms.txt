@@ -6,18 +6,18 @@ Numbers as of 2026-12-09.
 
 - Works at Aperis AI.
 - 18 public repositories on GitHub, about 300 stars in total, 314 followers.
-- YouTube channel [@YldzDikme](https://www.youtube.com/@YldzDikme): frontend projects, AI tools, creative coding and real development workflows.
+- YouTube channel [@YldzDikme](https://www.youtube.com/@YldzDikme), 25.7K subscribers, videos in Turkish: frontend projects, AI tools, creative coding and real development workflows.
 
 ## Projects
 
-- [Zeyvola](https://github.com/YildizDikme/zeyvola-screen-recorder): screen recorder and video editor for macOS and Windows. Records screen, camera and microphone separately, then suggests zooms from clicks, adds a camera bubble, blurs private areas and exports MP4 or WebM, including vertical formats. Works offline. Electron and TypeScript. 93 stars, 22 forks. Source-available.
-- [claude-video-edit](https://github.com/YildizDikme/claude-video-edit): Claude Code skill for editing talking-head, tutorial, explainer and Short videos. Word-accurate cuts from a transcript, GSAP motion graphics timed to speech, synthesized sound effects, loudness measurement, frame-exact 4K renders, and vertical reels from a long video. 71 stars. MIT.
-- [AI Savepoint](https://github.com/YildizDikme/ai-savepoint): Claude Code plugin and desktop app (Windows, macOS, Linux). Every new Claude Code chat starts knowing where the last one left off; the app shows this for every project and every Codex chat and hands a Codex chat over to Claude in one click. No API key, no MCP server. 47 stars. MIT.
-- [Creative Three.js](https://github.com/YildizDikme/creative-threejs) ([live demo](https://yildizdikme.github.io/creative-threejs/)): four browser projects in Three.js. A portfolio made of physics boxes, a turntable that presses any song into a real groove, and a packaging print studio. All textures and sounds are generated in code.
-- [3D spiral gallery](https://github.com/YildizDikme/3D-threejs-spiral-gallery): cinematic spiral image gallery with Three.js, custom GLSL shaders, Lenis and GSAP ScrollTrigger. 24 stars, 11 forks.
-- [Fluid reveal portfolio](https://github.com/YildizDikme/threejs-fluid-reveal-portfolio): full-screen WebGL fluid-trail reveal hero in Vite and Three.js.
-- [3D camera landing page](https://github.com/YildizDikme/3d-camera-landing-page): scroll-driven 3D product page with React Three Fiber and GSAP.
-- [Skinsight](https://github.com/YildizDikme/skinsight) ([live](https://analyze-your-skin.vercel.app)): AI skin analysis website with Next.js and the YouCam API.
+- [Zeyvola](https://github.com/YildizDikme/zeyvola-screen-recorder): screen recorder and video editor for macOS and Windows. Records screen, camera and microphone separately, then suggests zooms from clicks, adds a camera bubble, blurs private areas and exports MP4 or WebM, including vertical formats. Works offline. Electron and TypeScript. 93 stars, 22 forks. Source-available. Video (Turkish): https://youtu.be/zJFdgXLRVYE
+- [claude-video-edit](https://github.com/YildizDikme/claude-video-edit): Claude Code skill for editing talking-head, tutorial, explainer and Short videos. Word-accurate cuts from a transcript, GSAP motion graphics timed to speech, synthesized sound effects, loudness measurement, frame-exact 4K renders, and vertical reels from a long video. 71 stars. MIT. Video (Turkish): https://youtu.be/YsBLOjneHpU
+- [AI Savepoint](https://github.com/YildizDikme/ai-savepoint): Claude Code plugin and desktop app (Windows, macOS, Linux). Every new Claude Code chat starts knowing where the last one left off; the app shows this for every project and every Codex chat and hands a Codex chat over to Claude in one click. No API key, no MCP server. 47 stars. MIT. Video (Turkish): https://youtu.be/_oSWqD4JbJE
+- [Creative Three.js](https://github.com/YildizDikme/creative-threejs) ([live demo](https://yildizdikme.github.io/creative-threejs/)): four browser projects in Three.js. A portfolio made of physics boxes, a turntable that presses any song into a real groove, and a packaging print studio. All textures and sounds are generated in code. Video (Turkish): https://youtu.be/ockouo_XtNM
+- [3D spiral gallery](https://github.com/YildizDikme/3D-threejs-spiral-gallery): cinematic spiral image gallery with Three.js, custom GLSL shaders, Lenis and GSAP ScrollTrigger. 24 stars, 11 forks. Video (Turkish): https://youtu.be/JfmAm3sxCSc
+- [Fluid reveal portfolio](https://github.com/YildizDikme/threejs-fluid-reveal-portfolio): full-screen WebGL cursor-trail reveal hero in Vite and Three.js. Video (Turkish): https://youtu.be/_X_Seo1u9LM
+- [3D camera landing page](https://github.com/YildizDikme/3d-camera-landing-page): scroll-driven 3D product page with React Three Fiber and GSAP. Video (Turkish): https://youtu.be/iYwCzKy6W40
+- [Skinsight](https://github.com/YildizDikme/skinsight) ([live](https://analyze-your-skin.vercel.app)): AI skin analysis website with Next.js and the YouCam API. Video (Turkish): https://youtu.be/dCEox8NOHsg
 
 ## Product work
 
