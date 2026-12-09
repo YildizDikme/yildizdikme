@@ -1,0 +1,36 @@
+# Yıldız Dikme
+
+> Yıldız Dikme is a creative developer, founder and content creator from Istanbul, Türkiye, who designs, builds and shares digital experiences where code, motion and storytelling meet. Main projects: Zeyvola, a screen recorder and editor for macOS and Windows, and Claude Code tools for editing videos and keeping track of coding sessions. Also builds interactive 3D web experiences with Three.js, GLSL and GSAP, and publishes the building process on YouTube.
+
+Numbers as of 2026-12-09.
+
+- Works at Aperis AI.
+- 18 public repositories on GitHub, about 300 stars in total, 314 followers.
+- YouTube channel [@YldzDikme](https://www.youtube.com/@YldzDikme): frontend projects, AI tools, creative coding and real development workflows.
+
+## Projects
+
+- [Zeyvola](https://github.com/YildizDikme/zeyvola-screen-recorder): screen recorder and video editor for macOS and Windows. Records screen, camera and microphone separately, then suggests zooms from clicks, adds a camera bubble, blurs private areas and exports MP4 or WebM, including vertical formats. Works offline. Electron and TypeScript. 93 stars, 22 forks. Source-available.
+- [claude-video-edit](https://github.com/YildizDikme/claude-video-edit): Claude Code skill for editing talking-head, tutorial, explainer and Short videos. Word-accurate cuts from a transcript, GSAP motion graphics timed to speech, synthesized sound effects, loudness measurement, frame-exact 4K renders, and vertical reels from a long video. 71 stars. MIT.
+- [AI Savepoint](https://github.com/YildizDikme/ai-savepoint): Claude Code plugin and desktop app (Windows, macOS, Linux). Every new Claude Code chat starts knowing where the last one left off; the app shows this for every project and every Codex chat and hands a Codex chat over to Claude in one click. No API key, no MCP server. 47 stars. MIT.
+- [Creative Three.js](https://github.com/YildizDikme/creative-threejs) ([live demo](https://yildizdikme.github.io/creative-threejs/)): four browser projects in Three.js. A portfolio made of physics boxes, a turntable that presses any song into a real groove, and a packaging print studio. All textures and sounds are generated in code.
+- [3D spiral gallery](https://github.com/YildizDikme/3D-threejs-spiral-gallery): cinematic spiral image gallery with Three.js, custom GLSL shaders, Lenis and GSAP ScrollTrigger. 24 stars, 11 forks.
+- [Fluid reveal portfolio](https://github.com/YildizDikme/threejs-fluid-reveal-portfolio): full-screen WebGL fluid-trail reveal hero in Vite and Three.js.
+- [3D camera landing page](https://github.com/YildizDikme/3d-camera-landing-page): scroll-driven 3D product page with React Three Fiber and GSAP.
+- [Skinsight](https://github.com/YildizDikme/skinsight) ([live](https://analyze-your-skin.vercel.app)): AI skin analysis website with Next.js and the YouCam API.
+
+## Product work
+
+- Aperis AI, Vortex: product-facing interfaces for a real-time video intelligence platform, turning dense system behavior into clear, responsive web experiences.
+- İstanbul Senin: responsive frontend work across İstanbul Senin, the Istanbul municipality's superapp ecosystem, and the İBB Kültür cultural discovery experience.
+- Steel Genie: web interfaces for industrial estimating software that brings structural-steel workflows into the browser.
+
+## Skills
+
+JavaScript, TypeScript, React, Next.js, Vue, Tailwind CSS, Three.js and React Three Fiber, GLSL shaders, GSAP and scroll animation, Electron desktop apps, video tooling (FFmpeg, Whisper), Claude Code skills and plugins, UI design in Figma, motion design in After Effects.
+
+## Contact
+
+- GitHub: https://github.com/YildizDikme
+- LinkedIn: https://www.linkedin.com/in/yildizdikme/
+- YouTube: https://www.youtube.com/@YldzDikme

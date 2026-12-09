@@ -1,46 +1,38 @@
-## About Me
+## Yıldız Dikme
 
-Frontend Developer and Creative Developer focused on building interactive, user-centered and visually engaging web experiences.
+**Creative developer, founder and content creator.** I design, build and share digital experiences where code, motion and storytelling meet.
 
-I work mainly with JavaScript, React, Next.js, Tailwind CSS and Three.js. Recently, I have been exploring creative coding, WebGL interactions and AI-assisted development workflows to create more dynamic and experimental interfaces.
+Right now I'm building **[Zeyvola](https://github.com/YildizDikme/zeyvola-screen-recorder)**, a screen recorder that zooms where you click and hides what should stay private, and **Claude Code** tools that edit videos with you and remember where you left off. I also build product interfaces, from a real-time video intelligence platform at Aperis AI to İstanbul Senin, Istanbul's city superapp. Then I share the process on [YouTube](https://www.youtube.com/@YldzDikme).
 
-I enjoy turning design ideas into polished frontend projects. My work sits between design and code: clean UI, smooth interactions, responsive layouts and creative visual experiences.
+<table>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/YildizDikme/zeyvola-screen-recorder">Zeyvola</a></b> <a href="https://github.com/YildizDikme/zeyvola-screen-recorder/stargazers"><img src="https://img.shields.io/github/stars/YildizDikme/zeyvola-screen-recorder?style=flat-square&label=%E2%98%85&color=555" alt="GitHub stars"></a>
+<br><a href="https://github.com/YildizDikme/zeyvola-screen-recorder"><img src="https://raw.githubusercontent.com/YildizDikme/zeyvola-screen-recorder/main/docs/screenshots/kahraman.png" alt="Zeyvola's editor: zooms and a privacy area on the timeline, camera bubble in the preview"></a>
+<br><sub>Screen recorder and editor for macOS and Windows. Automatic zoom from your clicks, camera bubble, privacy blur, vertical formats. Everything stays on your computer.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/YildizDikme/claude-video-edit">claude-video-edit</a></b> <a href="https://github.com/YildizDikme/claude-video-edit/stargazers"><img src="https://img.shields.io/github/stars/YildizDikme/claude-video-edit?style=flat-square&label=%E2%98%85&color=555" alt="GitHub stars"></a>
+<br><a href="https://github.com/YildizDikme/claude-video-edit"><img src="https://raw.githubusercontent.com/YildizDikme/claude-video-edit/main/docs/images/hero.jpg" alt="The waveform of a spoken sentence, measured live while editing"></a>
+<br><sub>A Claude Code skill that edits talking-head videos, tutorials and Shorts with you: word-accurate cuts, motion graphics locked to your words, sound effects made from math.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/YildizDikme/ai-savepoint">AI Savepoint</a></b> <a href="https://github.com/YildizDikme/ai-savepoint/stargazers"><img src="https://img.shields.io/github/stars/YildizDikme/ai-savepoint?style=flat-square&label=%E2%98%85&color=555" alt="GitHub stars"></a>
+<br><a href="https://github.com/YildizDikme/ai-savepoint"><img src="https://raw.githubusercontent.com/YildizDikme/ai-savepoint/main/docs/images/where-you-left-off.png" alt="AI Savepoint desktop app showing where you left off in a project"></a>
+<br><sub>Every new Claude Code chat starts knowing where you left off. A desktop app shows it for all your projects and Codex chats. No API key, no MCP server.</sub>
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/YildizDikme/creative-threejs">Creative Three.js</a></b> · <a href="https://yildizdikme.github.io/creative-threejs/">live demo</a>
+<br><a href="https://yildizdikme.github.io/creative-threejs/"><img src="https://raw.githubusercontent.com/YildizDikme/creative-threejs/main/docs/vinyl-groove.jpg" alt="A record stylus riding a groove shaped by the song, 75 times magnified"></a>
+<br><sub>Four worlds in the browser: a portfolio made of boxes, a turntable that presses any song into a real groove, and a packaging print studio.</sub>
+</td>
+</tr>
+</table>
 
-I also create content on YouTube, where I share frontend projects, AI tools, creative coding experiments and real development workflows. Through YouTube, LinkedIn and GitHub, I aim to share what I learn, document my process and contribute to others who are building in tech.
+**Also:** [3D spiral gallery](https://github.com/YildizDikme/3D-threejs-spiral-gallery) (Three.js + GLSL) · [fluid reveal portfolio](https://github.com/YildizDikme/threejs-fluid-reveal-portfolio) (WebGL) · [3D camera landing page](https://github.com/YildizDikme/3d-camera-landing-page) (React Three Fiber) · [Skinsight](https://github.com/YildizDikme/skinsight) (AI skin analysis, Next.js)
 
-I am especially interested in:
+**Tools I reach for:** TypeScript, React, Next.js, Vue, Three.js / R3F, GLSL, GSAP, Electron, Tailwind, Figma, After Effects, Claude Code
 
-- Creative coding and WebGL interactions
-- Three.js / React Three Fiber experiences
-- AI-assisted web development
-- Motion-focused web interfaces
-- UI/UX and design-to-code workflows
-- Building real, useful and visually strong digital products
-
-Outside of development, I enjoy drawing, painting and exploring creative ideas. I see coding not only as a profession, but also as a creative medium.
-
-If you would like to connect, collaborate or explore my projects, you can reach me through the links below.
-
-## Socials
-
-LinkedIn: https://www.linkedin.com/in/yildizdikme/  
-YouTube: https://www.youtube.com/@YldzDikme
-
-## Tech Stack
-
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/scss-%23CC6699.svg?style=for-the-badge&logo=sass&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6)
-![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+**Elsewhere:** [YouTube](https://www.youtube.com/@YldzDikme), where I build these on camera · [LinkedIn](https://www.linkedin.com/in/yildizdikme/) · [llms.txt](https://github.com/YildizDikme/yildizdikme/blob/main/llms.txt)
