@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.gif">
-  <img alt="Yıldız Dikme: a pixel computer says welcome to my GitHub profile, types I love code &amp; making videos, then records me talking into a mic" src="assets/banner-light.gif" width="828">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YildizDikme/YildizDikme/main/assets/banner-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YildizDikme/YildizDikme/main/assets/banner-light.gif">
+  <img alt="Yıldız Dikme: a pixel computer says welcome to my GitHub profile, types I love code &amp; making videos, then records me talking into a mic" src="https://raw.githubusercontent.com/YildizDikme/YildizDikme/main/assets/banner-light.gif" width="828">
 </picture>
 
 Creative developer, founder and YouTuber from Istanbul.\
